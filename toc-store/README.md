@@ -50,10 +50,30 @@ The store is designed around a premium visual language: warm neutral colors, ser
 | `/about` | Brand story and values |
 | `/contact` | Contact details and enquiry form |
 
+## Storefront Preview
+
+### Products Page (`/shop`)
+
+The main catalogue page featuring live search, price/name sorting, category filter pills, stock badges, and quick add-to-cart actions.
+
+![TOC Shop Products Page](docs/images/shop-products.png)
+
+### Key Storefront Views
+
+| Home Hero (`/`) | Featured Collection (`/`) |
+| :---: | :---: |
+| ![TOC Home Hero](docs/images/home-hero.png) | ![TOC Featured Products](docs/images/home-featured.png) |
+
+| Product Detail (`/product/:id`) | Shopping Cart (`/cart`) |
+| :---: | :---: |
+| ![TOC Product Detail Page](docs/images/product-detail.png) | ![TOC Shopping Cart Page](docs/images/cart-page.png) |
+
 ## Folder Structure
 
 ```text
 toc-store/
++-- docs/
+|   +-- images/
 +-- public/
 |   +-- favicon.svg
 +-- src/
